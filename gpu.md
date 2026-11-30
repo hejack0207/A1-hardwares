@@ -23,3 +23,7 @@
 * [flightgear](https://github.com/FlightGear/flightgear)
 * [trap2](https://github.com/tale/trap2)
 * [open-examples](https://github.com/McNopper/OpenGL)
+
+## ai accel
+* [vllm-ascend](https://github.com/vllm-project/vllm-ascend)
+* [MoDA](https://github.com/hustvl/MoDA)

@@ -15,6 +15,7 @@
 * [asterinas](https://github.com/asterinas/asterinas)
 * [blueos](https://github.com/viveblueos/kernel)
 * [blueos-docs](https://github.com/viveblueos/book)
+* [littlekernel](https://github.com/littlekernel/lk)
 
 # vxworks
 * [vxworks_image_for_qemu](https://github.com/ruier/VxWorks_image_for_qemu)
@@ -44,6 +45,8 @@
 * [firmware](https://github.com/raspberrypi/firmware)
 * [documentation](https://github.com/raspberrypi/documentation)
 * [linux](https://github.com/raspberrypi/linux)
+* [rpi-open-firmware](https://github.com/christinaa/rpi-open-firmware)
+* [eggman-raspberrypi](https://github.com/eggman/raspberrypi)
 
 # raspberry app
 * [speed-camera](https://github.com/pageauc/speed-camera)
@@ -65,6 +68,12 @@
 * [xtensa-dynconfig](https://github.com/espressif/xtensa-dynconfig)
 * [xtensa-isa-doc](https://github.com/espressif/xtensa-isa-doc)
 * [xtensa-overlays](https://github.com/espressif/xtensa-overlays)
+* [esphome](https://github.com/esphome/esphome)
+* [esp-drone:espressif](https://github.com/espressif/esp-drone)
+* [EspSmith](https://github.com/fangkuaiLS/EspSmith)
+* [esp-dev-skill](https://github.com/JasonYANG170/esp-dev-skill)
+* [esp32-firmware-engineer-skill](https://github.com/adamlipecz/esp32-firmware-engineer-skill)
+* [esp32cam](https://github.com/yoursunny/esp32cam)
 
 # arduino
 * [arduino-cli](https://github.com/arduino/arduino-cli)
@@ -75,3 +84,5 @@
 * [barebox](https://github.com/barebox/barebox)
 * [busybox](https://github.com/mirror/busybox)
 * [ubus](https://github.com/openwrt/ubus)
+* [platformio-docs](https://github.com/platformio/platformio-docs)
+* [embedded_linux_skeleton](https://github.com/hhdang6637/embedded_linux_skeleton)

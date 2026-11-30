@@ -3,6 +3,9 @@
 * [BalanceWheel](https://github.com/SMDHuman/BalanceWheel)
 * [upkie](https://github.com/upkie/upkie)
 * [ElectronBot](https://github.com/peng-zhihui/ElectronBot)
+* [ESP32-selfbalance-robot](https://github.com/vincentcsl/ESP32-selfbalance-robot)
+* [WALL.E](https://github.com/zexiplus/WALL.E)
+* [agibot_x1_hardware](https://github.com/AgibotTech/agibot_x1_hardware)
 
 ## unitree
 * [unitree_ros](https://github.com/unitreerobotics/unitree_ros)
@@ -33,3 +36,10 @@
 
 # wireless
 * [gnuradio](https://github.com/gnuradio/gnuradio)
+* [uhd](https://github.com/EttusResearch/uhd)
+
+# iot
+* [johnny-five](https://github.com/rwaldron/johnny-five)
+
+# embodied ai
+* [EmbodiChain](https://github.com/DexForce/EmbodiChain)

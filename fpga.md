@@ -2,6 +2,7 @@
 * [awesome-fpga](https://github.com/Vitorian/awesome-fpga)
 * [awesome-fpga-boards](https://github.com/iDoka/awesome-fpga-boards)
 * [awesome-latticeFPGAs](https://github.com/kelu124/awesome-latticeFPGAs)
+* [FPGATechnologyGroup](https://github.com/suisuisi/FPGATechnologyGroup)
 
 ## xilinx
 * [dma-ip-drivers](https://github.com/Xilinx/dma_ip_drivers)
@@ -24,6 +25,7 @@
 * [verilog-pcie](https://github.com/alexforencich/verilog-pcie)
 * [uart](https://github.com/ben-marshall/uart)
 * [FPGA-radio](https://github.com/dawsonjon/FPGA-radio)
+* [PCIe-Physical-Layer](https://github.com/brown9804/PCIe-Physical-Layer)
 
 ## game sim
 * [gba_mister](https://github.com/MiSTer-devel/GBA_MiSTER)
@@ -34,6 +36,14 @@
 ## projects
 * [32-verilog-mini-projects](https://github.com/sudhamshu091/32-Verilog-Mini-Projects)
 
+## eda
+* [yosys](https://github.com/YosysHQ/yosys)
+* [OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD)
+* [f4pga](https://github.com/chipsalliance/f4pga)
+* [vtr](https://github.com/verilog-to-routing/vtr-verilog-to-routing)
+* [xls](https://github.com/google/xls)
+* [symbiflow-website](https://github.com/SymbiFlow/symbiflow-website)
+
 # verilog
 * [awesome-hdl](https://github.com/drom/awesome-hdl)
 * [open-fpga-verilog-tutorial](https://github.com/Obijuan/open-fpga-verilog-tutorial)
@@ -43,6 +53,10 @@
 * [cocotb](https://github.com/cocotb/cocotb)
 * [sv2v](https://github.com/zachjs/sv2v)
 * [OpenTimer](https://github.com/OpenTimer/OpenTimer)
+
+## hdl
+* [amaranth](https://github.com/amaranth-lang/amaranth)
+* [veryl](https://github.com/veryl-lang/veryl)
 
 # simulator
 * [firesim](https://github.com/firesim/firesim)
