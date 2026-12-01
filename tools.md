@@ -16,3 +16,11 @@
 * [velxio](https://github.com/davidmonterocrespo24/velxio)
 * [raspberrypi-emulator](https://github.com/alexandremendoncaalvaro/script-raspberrypi-emulator)
 * [RaspberryPiVM](https://github.com/romanzaikin/RaspberryPiVM)
+
+# 3d
+* [solidcraft](https://github.com/tangency-labs/solidcraft)
+* [sand3d](https://github.com/Sandflow-ai/sand3d)
+* [text-to-cad](https://github.com/earthtojake/text-to-cad)
+* [img2threejs](https://github.com/img2threejs/img2threejs)
+* [Matrix-3D](https://github.com/SkyworkAI/Matrix-3D)
+* [spark](https://github.com/sparkjsdev/spark)
