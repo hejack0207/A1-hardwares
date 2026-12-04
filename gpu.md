@@ -10,6 +10,7 @@
 * [libnvidia-container](https://github.com/NVIDIA/libnvidia-container)
 * [nvidia-contaienr-toolkit](https://github.com/NVIDIA/nvidia-contaienr-toolkit)
 * [nvidia-installer](https://github.com/NVIDIA/nvidia-installer)
+* [mHC.cu](https://github.com/AndreSlavescu/mHC.cu)
 
 ## vulkan
 * [awesome-vulkan](https://github.com/vinjn/awesome-vulkan)

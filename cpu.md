@@ -6,6 +6,7 @@
 ## arm
 * [arm_now](https://github.com/nongiach/arm_now)
 * [arm_now_templates](https://github.com/nongiach/arm_now_templates)
+* [armv8-bare-metal](https://github.com/NienfengYao/armv8-bare-metal)
 
 ## risc
 * [loongarch-documentation](https://github.com/loongson/LoongArch-Documentation)

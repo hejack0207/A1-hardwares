@@ -78,6 +78,9 @@
 # arduino
 * [arduino-cli](https://github.com/arduino/arduino-cli)
 
+# stm32
+* [stm32f107vct](https://github.com/PAANTH/stm32f107vct)
+
 # tools
 * [buildroot](https://github.com/buildroot/buildroot)
 * [u-boot](https://github.com/u-boot/u-boot)
