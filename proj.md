@@ -44,3 +44,6 @@
 # embodied ai
 * [EmbodiChain](https://github.com/DexForce/EmbodiChain)
 * [PLFM_RADAR](https://github.com/mitgor/PLFM_RADAR)
+* [pybullet_robots](https://github.com/erwincoumans/pybullet_robots)
+* [XiaomiRobotics](https://github.com/XiaomiRobotics/Xiaomi-Robotics-0)
+* [Thumbtroller](https://github.com/StuckAtPrototype/Thumbtroller)

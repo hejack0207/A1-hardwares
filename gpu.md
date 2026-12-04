@@ -22,6 +22,7 @@
 * [glfw](https://github.com/glfw/glfw)
 * [cubic](https://github.com/hejack0207/cubic)
 * [flightgear](https://github.com/FlightGear/flightgear)
+* [tilelang-ascend](https://github.com/tile-ai/tilelang-ascend)
 * [trap2](https://github.com/tale/trap2)
 * [open-examples](https://github.com/McNopper/OpenGL)
 
