@@ -58,9 +58,6 @@
 * [platform_bionic](https://github.com/aosp-mirror/platform_bionic)
 
 # esp32
-* [esp-idf](https://github.com/espressif/esp-idf.git)
-* [esphome](https://github.com/esphome/esphome.git)
-* [esp-hal](https://github.com/esp-rs/esp-hal.git)
 * [esp32-linux-build](https://github.com/jcmvbkbc/esp32-linux-build)
 * [buildroot](https://github.com/jcmvbkbc/buildroot)
 * [arduino-esp32](https://github.com/espressif/arduino-esp32)
