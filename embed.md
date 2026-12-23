@@ -58,9 +58,11 @@
 * [platform_bionic](https://github.com/aosp-mirror/platform_bionic)
 
 # esp32
+* [esp-idf](https://github.com/espressif/esp-idf.git)
+* [esphome](https://github.com/esphome/esphome.git)
+* [esp-hal](https://github.com/esp-rs/esp-hal.git)
 * [esp32-linux-build](https://github.com/jcmvbkbc/esp32-linux-build)
 * [buildroot](https://github.com/jcmvbkbc/buildroot)
-* [esp-idf](https://github.com/espressif/esp-idf)
 * [arduino-esp32](https://github.com/espressif/arduino-esp32)
 * [esp-bsp](https://github.com/espressif/esp-bsp)
 * [esp8266_rtos_sdk](https://github.com/espressif/ESP8266_RTOS_SDK)
@@ -68,7 +70,6 @@
 * [xtensa-dynconfig](https://github.com/espressif/xtensa-dynconfig)
 * [xtensa-isa-doc](https://github.com/espressif/xtensa-isa-doc)
 * [xtensa-overlays](https://github.com/espressif/xtensa-overlays)
-* [esphome](https://github.com/esphome/esphome)
 * [esp-drone:espressif](https://github.com/espressif/esp-drone)
 * [EspSmith](https://github.com/fangkuaiLS/EspSmith)
 * [esp-dev-skill](https://github.com/JasonYANG170/esp-dev-skill)
